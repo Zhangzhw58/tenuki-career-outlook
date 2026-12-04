@@ -1,0 +1,16 @@
+id,chain,name_zh,name_en,linked_nodes,salary_cn_wan_low,salary_cn_wan_high,salary_note,gap_score,fm_risk,evidence,rationale,source_url
+semi_metrology_algo,compute,半导体量检测算法（设备厂研发）,Semiconductor metrology/inspection algorithms (tool vendors),metrology;cn_metrology;cn_hbm;cn_adv_pkg,30,50,硕士应届年包；有挂牌 30–60k×15 薪,4.5,1.5,B,"国产化率低、订单增长；缺陷样本极少、亚像素精度、靠成像物理，通用模型是工具",https://campus.niuqizp.com/job-v8mNzntML.html
+adv_pkg_yield,compute,先进封装/HBM 良率与检测（产线）,Advanced packaging / HBM yield & inspection (fab line),cn_adv_pkg;cn_hbm;cowos,25,40,产线岗加班、倒班较重,4,2,B,"2027–2028 国内封装与 HBM 集中爬坡，良率即产能",https://finance.eastmoney.com/a/202607123802598889.html
+fab_process,compute,晶圆厂/封测工艺工程,Fab / packaging process engineering,cn_adv_logic;cn_adv_pkg;cn_hbm,25,35,长鑫研发岗约 30–35 万（个例）,4,1,B,"吃经验、无明显 35 岁危机；工艺知识模型拿不到",https://www.tmtpost.com/8197758.html
+infra_inference,compute,训练 Infra / 推理优化,Training infra / inference optimization,overseas_compute;cn_ai_compute,40,80,区间为推断；供需比约 0.15,5,2,C,"约 7 个岗位抢 1 个人；需要 GPU 集群与系统经验",https://eu.36kr.com/zh/p/4034999504721033
+cn_chip_software,compute,国产芯片软件栈适配（算子/编译器）,Domestic AI chip software stack,cn_ai_compute,,,薪资未查到,4.5,2,C,"国产芯片份额上升，生态与适配是落地瓶颈",https://finance.eastmoney.com/a/202610143895197375.html
+dc_power_cooling,compute,数据中心电力/液冷工程,Data-center power & cooling engineering,us_power,,,薪资未查到,4.5,1,C,"美国最硬约束；偏电气工程，离视觉较远",https://fortune.com/2026/09/03/ai-data-centers-demand-electric-grid/
+mm_foundation,compute,多模态基模预训练（大厂核心团队）,Multimodal foundation-model pretraining,overseas_compute;cn_ai_compute,40,100,硕士中位约 40 万；头部 65 万以上，极少数百万级,2.5,3,B,"岗位集中在十来家；风险不是被替代而是行业收敛、团队洗牌",https://news.qq.com/rain/a/20260718A0002E00
+llm_app_agent,compute,大模型应用 / Agent 算法,LLM application / agent algorithms,overseas_compute,30,50,区间为推断,2,4,C,"门槛低、转行者多；通用能力上升后定制工作被压缩",https://eu.36kr.com/zh/p/4034999504721033
+generic_vision,compute,通用工业视觉调试（3C/锂电）,Generic industrial vision tuning,,15,30,AOI 视觉算法挂牌 20–30k/月,2,4.5,B,"调阈值、打光、标准流程正被平台软件与零样本模型替代",https://gitcode.csdn.net/6a2ad21a10ee7a33f27b5315.html
+emb_deploy_reliability,embodied,具身真机部署与可靠性（失败检测/运行监控）,Embodied deployment & reliability (failure detection),emb_deploy,30,70,串起 VLA、数据、真机部署的人有 30–35% 溢价（机构自述）,5,1.5,C,"模型越强越需要判断它何时会错；To B 要求 99% 成功率",https://finance.eastmoney.com/a/202604223714089889.html
+emb_component_qc,embodied,机器人零部件精密质检,Precision QC of robot components,emb_reducer;emb_screw;emb_hand;emb_tactile,,,薪资未查到,3.5,1.5,C,"2026–2027 零部件集中扩产，价格战越激烈越要靠良率降本",https://finance.sina.com.cn/roll/2026-09-28/doc-initktny2898235.shtml
+emb_data_quality,embodied,机器人数据质量评估 / 分布外筛选,Robot data quality & OOD filtering,emb_data,,,薪资未查到,4,2,C,"训练场“片场数据”质量参差，需要筛选与评估",https://news.ifeng.com/c/8w5p6LlcXkW
+emb_3d_perception,embodied,机器人 3D 感知与位姿,Robot 3D perception & pose,emb_deploy,30,60,区间为推断,3.5,2.5,C,"亚毫米精度与标定，VLA 不直接解决；竞争者较多",https://m.liepin.com/zpjqrsjgcs/
+emb_vla,embodied,具身 VLA 大模型预训练,Embodied VLA pretraining,emb_data,50,130,北京 3–6 年高级算法 80–130 万（猎头自述）,3,3,C,"头部游戏，与多模态基模一样集中",https://www.news.cn/tech/20260311/945f2d1b05ad4b7283531b2e826f4208/c.html
+emb_data_collection,embodied,机器人数据采集（人力）,Robot data collection (manual),emb_data,,,一线 40–70 元/小时,2,4,C,"单价层层压低，长期被低成本采集、仿真和视频预训练替代",https://tmtpost.com/8172207.html

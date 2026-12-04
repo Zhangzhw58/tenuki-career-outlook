@@ -1,0 +1,13 @@
+id,made_on,due,statement_zh,statement_en,metric,probability,status,resolved_on,outcome,basis
+P001,2026-12-04,2027-07-31,到 2027 年中，台积电 CoWoS 月产能公开报道达到 18 万片以上,TSMC CoWoS capacity reported ≥180k wpm by mid-2027,TrendForce/台媒报道的 CoWoS 月产能,0.6,open,,,"2026 年底约 13 万，2027 年目标 20 万"
+P002,2026-12-04,2027-04-30,NAND 合约价 2027Q1 环比下跌,NAND contract prices fall QoQ in 2027Q1,TrendForce NAND 合约价,0.65,open,,,TrendForce 2026-11 预测
+P003,2026-12-04,2027-10-31,DRAM 合约价 2027Q3 环比涨幅不超过 3%,DRAM contract price growth ≤3% QoQ in 2027Q3,TrendForce DRAM 合约价,0.55,open,,,TrendForce：2027 下半年走平
+P004,2026-12-04,2027-07-15,2027 年 6 月 H100 租价指数仍不低于 2.5 美元/卡时,H100 rental index ≥$2.5/GPU-hr in June 2027,Computable / Silicon Data H100 指数,0.6,open,,,租价 2026 年回升；Rubin 放量会压旧卡价格
+P005,2026-12-04,2027-06-30,华为 950DT 超节点大规模交付有公开报道,Public reports of volume Ascend 950DT supernode shipments,公开报道,0.6,open,,,华为称 2026 年底或 2027 年初大规模供应
+P006,2026-12-04,2027-12-31,长鑫 HBM 被至少一款国产 AI 芯片量产产品采用,CXMT HBM used in at least one shipping domestic AI chip,公开报道/公司公告,0.55,open,,,寒武纪、平头哥测试中，良率约 20–30%
+P007,2026-12-04,2028-04-30,IDC 口径 2027 年中国 AI 加速卡国产份额不低于 55%,China domestic share of AI accelerators ≥55% in 2027 (IDC),IDC,0.6,open,,,2026H1 英伟达 34%、华为 28%；UBS 83% / Bernstein 55%
+P008,2026-12-04,2028-03-31,中科飞测 2027 年营收同比增长不低于 30%,Skyverse 2027 revenue growth ≥30%,公司年报,0.6,open,,,合同负债 +152%
+P009,2026-12-04,2028-03-31,猎聘等口径 2027 年芯片行业平均招聘年薪继续上涨,Average chip-industry offered salary keeps rising in 2027,猎聘年度报告,0.7,open,,,2026 年 1–9 月 +8.8%
+P010,2026-12-04,2028-01-31,特斯拉 Optimus 在 2027 年内开始对外部客户交付,Tesla Optimus begins external deliveries in 2027,公司公告,0.35,open,,,V3 多次推迟；公司称 2027 年底对外交付
+P011,2026-12-04,2028-03-31,国内谐波减速器主流价格 2027 年同比下降 15% 以上,Domestic harmonic reducer prices fall ≥15% YoY in 2027,行业报道,0.6,open,,,潜在产能 150–200 万台/年 vs 需求百万台出头
+P012,2026-12-04,2027-12-31,2027 年出现人形机器人整机企业被并购、停业或撤回 IPO 的公开报道不少于 5 起,≥5 humanoid makers merged/closed/IPO withdrawn in 2027,公开报道计数,0.6,open,,,发改委准入退出机制；150+ 家整机企业

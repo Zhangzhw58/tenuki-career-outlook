@@ -1,0 +1,34 @@
+node,company,metric,value,unit,period,status,source_type,as_of,source_url
+cowos,TSMC,CoWoS 月产能,13,万片/月,2026Q4,reported,媒体,2026-09-14,https://www.trendforce.com/news/2026-09-14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/
+cowos,TSMC,CoWoS 月产能目标,20,万片/月,2027Q4,forecast,媒体,2026-09-14,https://www.trendforce.com/news/2026-09-14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/
+cowos,TSMC,CoWoS 月产能（高盛口径）,22.75,万片/月,2027,forecast,券商/机构,2026-06-15,https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands
+cowos,TSMC,CoWoS 月产能,26,万片/月,2028Q4,forecast,媒体,2026-09-14,https://www.trendforce.com/news/2026-09-14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/
+cowos,OSAT,日月光/Amkor 等 2.5D 月产能,5-6,万片/月,2026,reported,媒体,2026-06-15,https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands
+cowos,TSMC,CoWoS 供需缺口,20→10,%,2026H1→2026Q4,reported,媒体,2026-06-15,https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands
+cowos,TSMC,CoPoS 面板级封装试产,—,—,2027Q2-Q3,forecast,媒体,2026-06-15,https://www.trendforce.com/news/2026/06/15/news-tsmc-cowos-supply-demand-gap-reportedly-seen-narrowing-from-20-to-10-by-end-2026-as-capacity-expands
+cowos,Intel,EMIB-T 等效月产能,4-4.5,万片/月,2028,forecast,券商/机构,2026-09-14,https://www.trendforce.com/news/2026-09-14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/
+hbm_dram,三星/SK海力士/美光,2027 年 DRAM+HBM 产能基本售罄,—,—,2027,reported,媒体,2026-08,https://www.tweaktown.com/news/113004/
+hbm_dram,SK海力士,CEO：2027 年为史上最严重存储短缺,—,—,2027,reported,媒体,2026,https://www.igorslab.de/en/sk-hynix-warns-of-the-industrys-worst-memory-shortage-in-2027/
+hbm_dram,Nvidia,供应承诺（主要锁存储）,3900,亿美元,FY27Q3,confirmed,官方,2026-11-17,https://futurumgroup.com/?p=98250
+cn_hbm,长鑫存储,HBM3E 良率,20-30,%,2026,reported,媒体,2026,https://www.rootdata.com/news/830731
+cn_adv_logic,中芯国际,产能利用率,97.3,%,2026Q3,confirmed,官方,2026-11-12,https://stock.10jqka.com.cn/20261113/c681813350.shtml
+cn_adv_logic,中芯国际,月产能（8 英寸当量）,111.68,万片/月,2026Q3,confirmed,官方,2026-11-12,https://stock.10jqka.com.cn/20261113/c681813350.shtml
+cn_ai_compute,华为,950DT 训练超节点大规模供应,—,—,2026Q4-2027Q1,reported,媒体,2026-10-03,https://news.qq.com/rain/a/20261003A09FST00
+cn_adv_pkg,国内封测,上半年扩产投资,近 400,亿元,2026H1,reported,媒体,2026-07-13,https://finance.eastmoney.com/a/202607133803982388.html
+cn_adv_pkg,盛合晶微,临港 3DIC 一期开工（约 100 亿元）,—,—,2026-06,reported,媒体,2026,https://finance.ifeng.com/c/8uvQewUL69i
+cn_adv_pkg,长电科技,2026 固定资产预算（投 2.5D/3D）,约 100,亿元,2026,reported,媒体,2026-07-13,https://finance.eastmoney.com/a/202607133803982388.html
+metrology,全球,量检测设备市场,超 180,亿美元,2025,reported,券商/机构,2026,https://www.yolegroup.com/press-release/15-in-2025-metrology-inspection-accelerate-semiconductor-innovation/
+metrology,KLA,先进封装设备市场,约 120,亿美元,2026,reported,官方,2026,https://www.nasdaq.com/articles/kla-gains-advanced-packaging-can-it-outpace-amat
+cn_metrology,中科飞测,合同负债同比,+151.7,%,2026Q3,confirmed,官方,2026-11,https://data.eastmoney.com/report/info/AP202611031831355756.html
+cn_metrology,国内,半导体设备国产化率 / 零部件,29 / 7.1,%,2026,reported,媒体,2026-11-20,https://www.guandian.cn/article/20261120/630694.html
+us_power,美国,大型变压器交期,128-144,周,2025Q2,reported,券商/机构,2025,https://www.tomshardware.com/tech-industry/artificial-intelligence/half-of-planned-us-data-center-builds-have-been-delayed-or-canceled-growth-limited-by-shortages-of-power-infrastructure-and-parts-from-china-the-ai-build-out-flips-the-breakers
+us_power,美国,2026 年数据中心投运,约 12,GW,2026,reported,媒体,2026-09-03,https://fortune.com/2026/09/03/ai-data-centers-demand-electric-grid/
+emb_body,全球,人形机器人出货预测,5-6,万台,2026,forecast,券商/机构,2026-08-20,https://news.qq.com/rain/a/20260820A06HTR00
+emb_body,Tesla,Optimus 目标产能,2,万台/周,2027Q4,forecast,官方,2026-10-21,https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/
+emb_body,优必选,Walker S 2026 年交付指引,5000,台,2026,confirmed,官方,2026-09,https://m.thepaper.cn/newsDetail_forward_34079519
+emb_reducer,国内,谐波减速器潜在产能,150-200,万台/年,2026,reported,媒体,2026-09-28,https://finance.sina.com.cn/roll/2026-09-28/doc-initktny2898235.shtml
+emb_reducer,绿的谐波,100 万台扩产达产时间推迟,—,—,2026Q4→2028Q4,confirmed,官方,2026-09-28,https://finance.sina.com.cn/roll/2026-09-28/doc-initktny2898235.shtml
+emb_screw,北特科技,行星滚柱丝杠规划产能,100,万套/年,2025Q4 投产,reported,媒体,2026-09-28,https://finance.sina.com.cn/roll/2026-09-28/doc-initktny2898235.shtml
+emb_hand,中国,灵巧手销量预测,7.02,万只,2026,forecast,券商/机构,2026-08-24,https://finance.eastmoney.com/a/202608243850956269.html
+emb_soc,Nvidia,Jetson T3000/T2000 模块供货,—,—,2027Q1,confirmed,官方,2026-07-15,https://blogs.nvidia.com/blog/2026/07/15/jetson-thor-robotics-edge-ai-agent/
+emb_data,中国,建成具身训练场,>70,个,2026-06,reported,媒体,2026,https://news.ifeng.com/c/8w5p6LlcXkW

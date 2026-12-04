@@ -1,0 +1,18 @@
+date,company,chain,type,detail,source_type,source_url
+2025-12,摩尔线程,compute,IPO,科创板上市，首日 +425%,媒体,https://eu.36kr.com/zh/p/4052567543960708
+2025-12,沐曦,compute,IPO,科创板上市；市值一度超 4000 亿元，2026-11-02 收于 1866 亿元,媒体,https://wallstreetcn.com/articles/3761558
+2026-01,壁仞科技,compute,IPO,港股上市，两轮合计募资超 100 亿港元,官方,https://www.tmtpost.com/7829011.html
+2026-04,盛合晶微,compute,IPO,科创板上市，募资约 48 亿元,媒体,https://finance.ifeng.com/c/8uvQewUL69i
+2026-07-09,燧原科技,compute,IPO,科创板注册批复，拟募资 60 亿元,官方,https://finance.ifeng.com/c/8v6x68fngd2
+2026-07-27,长鑫科技,compute,IPO,科创板上市，融资超 579 亿元，2026 年 A 股最大 IPO,官方,https://www.deloitte.com/cn/zh/about/press-room/deloitte-china-assists-listing-of-cxmt-on-sse-star-market.html
+2026-08,宇树科技,embodied,IPO,科创板上市，市值约 610 亿元,媒体,https://tech.ifeng.com/c/8xfQKTXTVDo
+2026-10,寒武纪,compute,财报,前三季度营收 95.26 亿元（+106.8%），归母净利 37.15 亿元,官方,https://finance.eastmoney.com/a/202610283910684441.html
+2026-10,摩尔线程,compute,财报,前三季度营收 32.89 亿元（+319%），扣非转正,官方,https://wap.eastmoney.com/a/202610233906597312.html
+2026-10,海光信息,compute,财报,前三季度营收 149.55 亿元（+57.6%）,官方,https://finance.eastmoney.com/a/202610283910684441.html
+2026-10-28,宇树科技,embodied,财报,前三季度营收 18.17 亿元（+55.7%），扣非 -18.8%，增收不增利,官方,https://www.ithome.com/1/019/144.htm
+2026-11-03,AMD,compute,财报,Q3 营收 134 亿美元（+45%），数据中心 +97%，Q4 指引约 170 亿美元,官方,https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles
+2026-11-12,英伟达,compute,治理,黄仁勋辞去总裁、CEO 和董事；CFO Kress 兼任临时 CEO（8-K）,官方,https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm
+2026-11-17,英伟达,compute,财报,FY27Q3 营收 1158 亿美元（+103%），Q4 指引 1300 亿美元；Rubin 首季约 200 亿美元,官方,https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/
+2026-11-23,英伟达,compute,治理,董事会一致决定黄仁勋复任总裁兼 CEO；独立委员会调查仍在进行（8-K）,官方,https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm
+2026-01~08,中国机器人,embodied,融资,前 8 个月披露股权融资超 1217 亿元（机器人整体口径）,媒体,https://finance.ifeng.com/c/8vUekwF0j77
+2026-05,Physical Intelligence,embodied,融资,C 轮约 10.5 亿美元，估值约 110 亿美元,媒体,https://sacra.com/c/physical-intelligence/

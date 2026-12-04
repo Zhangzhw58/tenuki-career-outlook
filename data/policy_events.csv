@@ -1,0 +1,20 @@
+date,region,chain,direction,event,source_type,source_url
+2025-08,cn,compute,扶持国产,国有数据中心/公共算力枢纽须 50% 以上国产芯片（未见原文）,媒体,https://www.scmp.com/tech/tech-war/article/3322119/china-mandates-more-domestic-ai-chips-data-centres-cut-reliance-nvidia
+2025-09-17,cn,compute,限制进口,网信办叫停采购测试 RTX Pro 6000D；海关查验扩大到先进半导体,媒体,https://www.datacenterdynamics.com/en/news/chinas-internet-regulator-tells-chinese-tech-companies-to-stop-buying-nvidia-ai-chips-report/
+2025-10,cn,compute,扶持国产,十五五规划建议：超常规措施攻关集成电路；全面实施人工智能+,官方,https://wallstreetcn.com/articles/3758062
+2025-11,cn,compute,扶持国产,国家资助数据中心项目禁用外国加速卡（媒体报道）,媒体,https://www.tomshardware.com/tech-industry/china-drafts-295-billion-plan-to-build-a-national-ai-data-center-grid-running-on-80-percent-domestic-chips
+2025-11-27,cn,embodied,规范,发改委警示人形机器人过热，将建立准入退出机制,官方,https://www.ndrc.gov.cn/xwdt/wszb/11yxwfbh1/wzsl/202511/t20251127_1401983.html
+2025-12,us,compute,收紧,实体清单新增 32 家，含为中芯供设备的国内设备商,官方,https://tribune.com.pk/story/2566633/us-tech-clampdown-widens-to-32-firms-across-asia-and-middle-east
+2026-01-15,us,compute,有条件放行,BIS 对华部分先进 AI 芯片改为逐案审查（H200 约 10 家获批、25% 分成、限量）,官方,https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm
+2026-02-28,cn,embodied,规范,《人形机器人与具身智能标准体系（2026 版）》发布,官方,https://www.news.cn/tech/20260302/3d0ff411d1d94995b4f0277d29e58e19/c.html
+2026-03,cn,compute,扶持国产,十五五规划纲要：全国一体化算力网、超大规模智算集群,官方,https://www.tmtpost.com/7901653.html
+2026-06,cn,compute,扶持国产,全国 AI 数据中心网络计划草案，目标 80% 国产芯片,媒体,https://thenextweb.com/news/china-295-billion-ai-data-centre-plan
+2026-06-08,us,compute,收紧,美国防部 1260H 清单重新列入长江存储、长鑫，含中芯,官方,https://www.tomshardware.com/pc-components/dram/us-dod-adds-cxmt-catl-tencent-to-list-of-companies-suspected-of-aiding-the-chinese-military
+2026-06-12,cn,embodied,扶持落地,工信部、国资委实景实训专项行动：年底百个以上场景、万台级落地,官方,https://www.news.cn/tech/20260612/a069b3a9948b4e0aaaa94cf3d618e545/c.html
+2026-06-18,us,compute,收紧（待定）,实体清单待公布名单据报含长鑫、DeepSeek,媒体,https://www.malaymail.com/news/world/2026/06/18/deepseek-cxmt-among-chinese-firms-awaiting-us-entity-list-action-as-washington-weighs-trade-risks/224127
+2026-09-15,cn,compute,扶持国产,《电子信息制造业发展十五五规划》：集成电路全链条攻关,官方,https://news.ifeng.com/c/8wRgdKTOMku
+2026-10,cn,compute,扶持国产,大基金三期子基金增资士兰集华 9 亿元（12 英寸模拟产线）,官方,https://cj.sina.com.cn/articles/view/1960136440/74d54ef800108tcwc
+2026-11-16,cn,embodied,规范,工信部公告发布 5 项人形机器人标准（能力分级、关节、灵巧手、训练场、训练数据）,官方,https://www.ncsti.gov.cn/kjdt/kjrd/202611/t20261118_264191.html
+2026-11-17,us,compute,收紧,英伟达已停止向中国发运获许可的 Hopper；Blackwell 仍禁,官方,https://futurumgroup.com/?p=98250
+2026-11-19,us,compute,收紧,BIS 临时最终规则：远程访问/云管控，废除 AI Diffusion Rule,官方,https://www.hklaw.com/en/insights/publications/2026/11/controls-in-the-cloud-bis-extends-export-controls
+2027-01-10,us-cn,compute,不确定,中美休战（稀土管控暂停）到期,媒体,https://www.atlanticcouncil.org/?p=961235

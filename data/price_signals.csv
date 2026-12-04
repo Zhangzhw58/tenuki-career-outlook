@@ -1,0 +1,11 @@
+date,item,value,unit,kind,source_type,source_url
+2025-10,H100 一年期合约租价,1.70,美元/卡时,rental,券商/机构,https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity
+2026-03,H100 一年期合约租价,2.35,美元/卡时,rental,券商/机构,https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity
+2026-10-01,H100 租价（Ornn 指数）,2.92,美元/卡时,rental,媒体,https://cryptobriefing.com/h100-rental-prices-slide-ornn-ai/
+2026-10-24,H100 租价（Silicon Data SDH100RT）,2.88,美元/卡时,rental,券商/机构,https://www.silicondata.com/
+2026-10,CoWoS 报价（传）,10~20,% 涨幅,packaging,媒体,https://trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge
+2026Q4,DRAM 合约价,10~15,% 环比,memory,券商/机构,https://trendforce.com/presscenter/news/20261127-13327.html
+2027Q1,DRAM 合约价（预测）,3~8,% 环比,memory,券商/机构,https://trendforce.com/presscenter/news/20261127-13327.html
+2027Q1,NAND 合约价（预测）,<0,% 环比,memory,券商/机构,https://www.kitguru.net/?p=752278
+2026,谐波减速器单台成本（来福）,482→351,元,embodied,媒体,https://www.huxiu.com/article/4891576.html
+2026,6 自由度灵巧手价格,6000~8000,元,embodied,媒体,https://finance.eastmoney.com/a/202608243850956269.html

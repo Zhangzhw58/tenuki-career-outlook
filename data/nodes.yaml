@@ -1,0 +1,22 @@
+# 产业链节点。chain: compute（AI 算力链）/ embodied（具身智能链）
+# region: global / cn（国内单列）
+nodes:
+  - {id: cowos, chain: compute, region: global, name_zh: "先进封装 CoWoS/2.5D", name_en: "Advanced packaging (CoWoS/2.5D)"}
+  - {id: hbm_dram, chain: compute, region: global, name_zh: "HBM / DRAM", name_en: "HBM / DRAM"}
+  - {id: nand, chain: compute, region: global, name_zh: "NAND 闪存", name_en: "NAND flash"}
+  - {id: overseas_compute, chain: compute, region: global, name_zh: "海外 GPU 算力（租价代理）", name_en: "Overseas GPU compute (rental proxy)"}
+  - {id: us_power, chain: compute, region: global, name_zh: "美国数据中心电力设备", name_en: "US data-center power equipment"}
+  - {id: metrology, chain: compute, region: global, name_zh: "量检测设备（全球）", name_en: "Metrology & inspection tools (global)"}
+  - {id: cn_ai_compute, chain: compute, region: cn, name_zh: "国内高端 AI 芯片供给", name_en: "China high-end AI chip supply"}
+  - {id: cn_adv_logic, chain: compute, region: cn, name_zh: "国内先进制程（中芯 N+2/N+3）", name_en: "China leading-edge logic (SMIC N+2/N+3)"}
+  - {id: cn_hbm, chain: compute, region: cn, name_zh: "国产 HBM（长鑫）", name_en: "China HBM (CXMT)"}
+  - {id: cn_adv_pkg, chain: compute, region: cn, name_zh: "国内先进封装（长电/通富/盛合）", name_en: "China advanced packaging"}
+  - {id: cn_metrology, chain: compute, region: cn, name_zh: "国产量检测设备与人才", name_en: "China metrology tools & talent"}
+  - {id: emb_reducer, chain: embodied, region: cn, name_zh: "谐波减速器", name_en: "Harmonic reducers"}
+  - {id: emb_screw, chain: embodied, region: cn, name_zh: "行星滚柱丝杠", name_en: "Planetary roller screws"}
+  - {id: emb_hand, chain: embodied, region: cn, name_zh: "灵巧手", name_en: "Dexterous hands"}
+  - {id: emb_tactile, chain: embodied, region: cn, name_zh: "触觉传感器/电子皮肤", name_en: "Tactile sensors / e-skin"}
+  - {id: emb_soc, chain: embodied, region: global, name_zh: "机器人端侧芯片", name_en: "Robot edge SoCs"}
+  - {id: emb_body, chain: embodied, region: global, name_zh: "人形整机产能 vs 生产性需求", name_en: "Humanoid capacity vs productive demand"}
+  - {id: emb_data, chain: embodied, region: global, name_zh: "真机高质量数据", name_en: "High-quality real-robot data"}
+  - {id: emb_deploy, chain: embodied, region: global, name_zh: "现场部署与可靠性能力", name_en: "Field deployment & reliability"}
