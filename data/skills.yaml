@@ -1,0 +1,50 @@
+# 技能词典：简历里出现任一别名即算具备（不区分大小写）。可以随时补充别名。
+skills:
+  python: {name: Python, aliases: [python, numpy, pandas]}
+  cpp: {name: C/C++, aliases: ["c++", "cpp", "c 语言", "c语言"]}
+  pytorch: {name: PyTorch/深度学习框架, aliases: [pytorch, tensorflow, jax, 深度学习]}
+  cv_basics: {name: 图像处理/OpenCV, aliases: [opencv, 图像处理, image processing, 计算机视觉, computer vision]}
+  defect_detection: {name: 缺陷检测/AOI, aliases: [缺陷检测, defect detection, aoi, 外观检测, 表面缺陷, 质检]}
+  anomaly_detection: {name: 异常检测/少样本, aliases: [异常检测, anomaly detection, 少样本, few-shot, zero-shot, 零样本, mvtec]}
+  foundation_models: {name: 视觉/多模态基础模型, aliases: [clip, dinov2, dino, vlm, 多模态, multimodal, 基础模型, foundation model, sam]}
+  optics_imaging: {name: 光学成像, aliases: [光学, 成像, optics, 显微, 干涉, 偏振, sem, 电子束, 光谱]}
+  metrology: {name: 量测/亚像素测量, aliases: [量测, metrology, 亚像素, sub-pixel, 膜厚, 套刻, overlay, cd 测量]}
+  semiconductor_process: {name: 半导体工艺/封装/良率, aliases: [半导体, 晶圆, wafer, 封装, cowos, hbm, 良率, yield, 工艺, tsv, 键合]}
+  statistics_spc: {name: 统计过程控制/DOE, aliases: [spc, doe, 统计过程控制, 实验设计, 六西格玛]}
+  cuda: {name: CUDA/算子开发, aliases: [cuda, 算子, kernel, triton]}
+  distributed_training: {name: 分布式训练, aliases: [分布式训练, megatron, deepspeed, fsdp, nccl]}
+  inference_opt: {name: 推理优化/模型压缩, aliases: [推理优化, tensorrt, vllm, 量化, quantization, 剪枝, 蒸馏, onnx]}
+  compilers: {name: AI 编译器, aliases: [编译器, mlir, tvm, llvm, compiler]}
+  embedded: {name: 嵌入式/端侧部署, aliases: [嵌入式, embedded, arm, rtos, jetson, 端侧, fpga]}
+  robotics: {name: 机器人/ROS/控制, aliases: [ros, 机器人, robot, 运动规划, 运动控制, 机械臂, manipulation]}
+  point_cloud_3d: {name: 3D 视觉/点云/标定, aliases: [点云, point cloud, 3d 视觉, 位姿, pose estimation, 标定, calibration, 结构光, 双目]}
+  sim2real: {name: 仿真/Sim2Real, aliases: [仿真, isaac, mujoco, sim2real, gazebo]}
+  data_engineering: {name: 数据工程/数据集构建, aliases: [数据清洗, 数据管线, data pipeline, 数据集构建, 数据标注, 标注]}
+  evaluation: {name: 评测/基准设计, aliases: [评测, benchmark, 基准, evaluation]}
+  safety_reliability: {name: 可靠性/失败检测/分布外, aliases: [可靠性, reliability, 失败检测, failure detection, 分布外, ood, out-of-distribution, 漂移, drift, 安全]}
+  llm_apps: {name: 大模型应用/Agent, aliases: [agent, rag, langchain, 提示词, prompt]}
+  pretraining: {name: 大模型预训练, aliases: [预训练, pretraining, pre-training, scaling law]}
+  papers: {name: 顶会论文, aliases: [cvpr, iccv, eccv, neurips, icml, iclr, aaai, tpami]}
+  power_electrical: {name: 电力/电气/液冷, aliases: [电力, 电气, 配电, 液冷, 暖通, 变压器]}
+  mechanical: {name: 机械设计, aliases: [机械设计, 减速器, 丝杠, solidworks, 结构设计]}
+  machine_vision_sw: {name: 机器视觉软件, aliases: [halcon, visionpro, 海康 vm]}
+  field_deploy: {name: 现场部署/量产落地, aliases: [现场部署, 产线, 落地, 驻厂, 量产, 部署上线]}
+
+# 每类岗位需要的技能：core 必备，plus 加分
+job_skills:
+  semi_metrology_algo: {core: [python, cpp, cv_basics, defect_detection], plus: [anomaly_detection, optics_imaging, metrology, semiconductor_process, foundation_models, papers]}
+  adv_pkg_yield: {core: [python, defect_detection, semiconductor_process], plus: [statistics_spc, data_engineering, anomaly_detection, field_deploy]}
+  fab_process: {core: [semiconductor_process, statistics_spc], plus: [optics_imaging, metrology, data_engineering]}
+  infra_inference: {core: [python, cpp, cuda, pytorch], plus: [distributed_training, inference_opt, compilers]}
+  cn_chip_software: {core: [cpp, cuda, pytorch], plus: [compilers, inference_opt, embedded]}
+  dc_power_cooling: {core: [power_electrical], plus: [mechanical, data_engineering]}
+  mm_foundation: {core: [python, pytorch, foundation_models, pretraining], plus: [distributed_training, papers, data_engineering]}
+  llm_app_agent: {core: [python, llm_apps], plus: [foundation_models, evaluation]}
+  generic_vision: {core: [cv_basics, defect_detection], plus: [machine_vision_sw, cpp, field_deploy]}
+  ai_eval_safety: {core: [python, evaluation, safety_reliability], plus: [anomaly_detection, foundation_models, papers]}
+  emb_deploy_reliability: {core: [python, robotics, safety_reliability], plus: [anomaly_detection, field_deploy, embedded, point_cloud_3d]}
+  emb_component_qc: {core: [cv_basics, defect_detection], plus: [metrology, anomaly_detection, mechanical, field_deploy]}
+  emb_data_quality: {core: [python, data_engineering], plus: [anomaly_detection, safety_reliability, robotics, evaluation]}
+  emb_3d_perception: {core: [python, cpp, point_cloud_3d], plus: [robotics, cv_basics, embedded]}
+  emb_vla: {core: [python, pytorch, foundation_models, robotics], plus: [pretraining, sim2real, distributed_training, papers]}
+  emb_data_collection: {core: [robotics], plus: [data_engineering]}

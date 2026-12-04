@@ -2,3 +2,13 @@
 __pycache__/
 *.pyc
 .DS_Store
+# 简历和个人报告只留在本机，绝不提交
+resumes/*
+!resumes/README.md
+out/
+*简历*
+*resume*.pdf
+*resume*.docx
+*cv*.pdf
+!examples/
+!examples/**

@@ -1,0 +1,18 @@
+# 基础模型能力情景（到 2028 年底）。用于给每类岗位估“被替代风险”随时间的变化。
+# 依据：data/capability_milestones.csv。METR 2026-11 估计任务时长翻倍时间约 3.6 个月（95% CI 2.1–4.9）。
+scenarios:
+  slow:
+    name_zh: 慢
+    name_en: Slow
+    assumption: "任务时长翻倍放慢到 ≥8 个月；可靠性（长任务成功率、误报）成为瓶颈；机器人真实场景成功率仍低于 50%"
+    signals: "METR 新口径时长两个季度内不再翻倍；新模型在 OSWorld 2.0 等长流程评测上停滞"
+  mid:
+    name_zh: 中
+    name_en: Medium
+    assumption: "翻倍时间 4–6 个月；软件和办公类任务大面积自动化，物理世界和高可靠场景仍需人把关"
+    signals: "2027 年内 METR 时长达到数周级；具身 VLA 在工厂短任务接近人工效率"
+  fast:
+    name_zh: 快
+    name_en: Fast
+    assumption: "保持 ≤3.6 个月翻倍（METR 朴素外推 2027-07 约 200 小时）；模型能自主完成多数软件研发；VLA 用百条以内示范适配新产线"
+    signals: "METR 时长 2027 年中超过 100 小时；工厂长任务效率超过人工 70%"

@@ -6,21 +6,25 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**", "reports/**"]
+    paths: ["data/**", "scripts/**", "reports/**", "tools/**"]
 
 permissions:
   contents: write
 
+# 同一时间只跑一个，后来的排队（不取消正在跑的，免得半途提交）
 concurrency:
-  group: weekly-update
+  group: weekly-update-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: main          # 总是基于最新的 main，而不是触发时的旧提交
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
@@ -30,19 +34,27 @@ jobs:
           pip install -r requirements.txt
       - name: 检查数据表
         run: python scripts/validate.py
-      - name: 拉取外部数据（Epoch AI、GPU 租价指数）
+      - name: 拉取外部数据（Epoch AI、GPU 租价指数、上市雇主财报）
         if: github.event_name != 'push'
+        continue-on-error: true
         run: |
           python scripts/fetch_epoch.py
           python scripts/fetch_gpu_index.py
+          pip install akshare && python scripts/fetch_employer_financials.py
       - name: 生成图表和看板
         run: |
           python scripts/build_charts.py
           python scripts/build_site.py
+          python tools/career_path.py examples/resume_example.md --out examples/resume_example_report.md
       - name: 提交更新
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/external docs
-          if git diff --cached --quiet; then echo "没有变化"; else
-            git commit -m "chore: 每周自动更新数据与看板 ($(date -u +%F))" && git push; fi
+          git add data docs examples/resume_example_report.md
+          if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
+          git commit -m "chore: 每周自动更新数据与看板 ($(date -u +%F))"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            echo "推送失败，第 $i 次重试"; sleep 10
+          done
+          exit 1

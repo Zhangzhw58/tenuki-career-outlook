@@ -50,12 +50,47 @@ for r in read_csv("jobs.csv"):
             errors.append(f"jobs: {r['id']} 关联了未知节点 {n}")
 
 for t, cols in [("policy_events.csv", ["date", "region", "direction", "event", "source_type"]),
-                ("market_events.csv", ["date", "company", "type", "detail", "source_type"]),
+                ("employer_events.csv", ["date", "employer", "signal_type", "detail", "employment_reading", "source_type"]),
+                ("industry_climate.csv", ["indicator", "period", "value", "grade", "source_type", "as_of"]),
+                ("hiring_metrics.csv", ["platform", "metric", "definition", "reading", "value", "grade", "quality_note"]),
+                ("employer_unlisted.csv", ["company", "signal", "date", "detail", "severity", "grade"]),
+                ("hype_history.csv", ["wave", "trigger", "capital_peak", "first_contraction"]),
+                ("capability_milestones.csv", ["benchmark", "date", "value", "unit", "grade"]),
                 ("price_signals.csv", ["date", "item", "value", "unit", "source_type"]),
                 ("practitioner_notes.csv", ["date", "topic", "kind", "note"])]:
     for r in read_csv(t):
         need(t, r, cols)
         url_ok(t, r)
+
+for r in read_csv("hype_stage.csv"):
+    need("hype_stage", r, ["direction", "stage", "evidence", "watch_next", "grade"])
+    if r["stage"] not in {"技术触发", "资本高峰", "招聘高峰", "缩招", "洗牌"}:
+        errors.append(f"hype_stage: 阶段非法 {r['stage']}")
+
+stages = {r["direction"] for r in read_csv("hype_stage.csv")}
+for r in read_csv("jobs.csv"):
+    if r["fm_effect"] not in {"更需要", "中性", "被替代"}:
+        errors.append(f"jobs: {r['id']} fm_effect 非法")
+    for c in ("risk_2028_slow", "risk_2028_mid", "risk_2028_fast"):
+        if not 1 <= float(r[c]) <= 5:
+            errors.append(f"jobs: {r['id']} {c} 应在 1..5")
+    if r["hype_direction"] not in stages:
+        errors.append(f"jobs: {r['id']} hype_direction 不在 hype_stage.csv 里: {r['hype_direction']}")
+
+import yaml
+from common import DATA
+sk = yaml.safe_load(open(DATA / "skills.yaml", encoding="utf-8"))
+job_ids = {r["id"] for r in read_csv("jobs.csv")}
+for jid, req in sk["job_skills"].items():
+    if jid not in job_ids:
+        errors.append(f"skills.yaml: 未知岗位 {jid}")
+    for s_ in req["core"] + req.get("plus", []):
+        if s_ not in sk["skills"]:
+            errors.append(f"skills.yaml: {jid} 用了未定义的技能 {s_}")
+for p in yaml.safe_load(open(DATA / "paths.yaml", encoding="utf-8"))["paths"]:
+    for st in p["steps"]:
+        if st["job"] not in job_ids:
+            errors.append(f"paths.yaml: {p['id']} 引用未知岗位 {st['job']}")
 
 for r in read_csv("predictions.csv"):
     need("predictions", r, ["id", "made_on", "due", "statement_zh", "metric", "probability", "status"])

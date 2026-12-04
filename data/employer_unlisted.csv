@@ -1,0 +1,9 @@
+company,chain,signal,date,detail,severity,grade,source_url
+无境动力,embodied,欠薪/停缴社保,2026-10,2026-08 起欠薪，9 月停缴公积金，10 月停缴社保，已停工（媒体报道）,高,C,https://m.chinaventure.com.cn/news/114-20261116-394056.html
+深兰机器人,embodied,破产清算受理,2026-05,浦东法院受理破产清算（媒体报道，可在全国企业破产重整案件信息网核对）,高,B,https://cbndata.com/information/296017
+达闼（北京）,embodied,破产清算受理,2025-10,北京公司被受理破产清算（媒体报道）,高,B,https://cbndata.com/information/296017
+阿米奥机器人,embodied,人员收缩,2026,团队从约 130 人缩到 70 余人（媒体报道）,中,C,https://www.huxiu.com/article/4905792.html
+机器人行业（统计）,embodied,倒闭数量,2026-11,近 19 个月倒闭的机器人企业超过 20 家（媒体统计）,中,C,https://www.woshipm.com/operate/6494329.html
+二线具身公司（泛指）,embodied,招聘停滞,2026,算法岗面试多数“没有下文”（媒体报道）,中,C,https://www.huxiu.com/article/4905792.html
+Figure,embodied,融资间隔,2025-09,上一轮定价融资 2025-09；到 2027-03 将超过 18 个月（需关注是否有新一轮）,低,B,https://figure.ai/news/series-c
+Physical Intelligence,embodied,融资间隔,2026-05,C 轮约 10.5 亿美元，2026-10 传再融资，资金充足,低,C,https://sacra.com/c/physical-intelligence/

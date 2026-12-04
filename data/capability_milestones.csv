@@ -1,0 +1,8 @@
+benchmark,what_it_measures,date,value,unit,note,grade,source_url
+METR 任务时长（50% 成功）,模型能独立完成的软件/研究任务长度（按人类耗时计）,2026-03,≥16,小时,Claude Mythos Preview 早期快照（95% CI 8.5–55 小时）,B,https://metr.org/time-horizons/
+METR 任务时长（50% 成功）,同上（TH2 更难的任务集，不能和旧口径直接比）,2026-11-20,最高约 27,小时,翻倍时间约 3.6 个月（95% CI 2.1–4.9）；二手转述，待核对原文,C,https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+SWE-bench Verified,真实 GitHub 代码修复,2026-09,约 97,%,已基本饱和，多家榜单停止更新；第三方数字,C,https://www.vals.ai/benchmarks/swebench
+OSWorld-Verified,在真实电脑上完成办公/操作任务,2026-10,约 86,%,人类基线约 72%（未找到官方出处）；榜单头名各家不一,C,https://www.benchlm.ai/benchmarks/osworld-verified
+具身：仿真 vs 真实家庭,机器人操作任务成功率,2026,89.4 vs 12.4,%,斯坦福 AI Index 2026：仿真到真实家庭落差巨大,B,https://news.ifeng.com/c/8w5p6LlcXkW
+具身：新本体适配所需示范,通用 VLA 适配新机器人所需示范数,2026-07-30,<200,条,Gemini Robotics On-Device 2（厂商自述）,B,https://deepmind.google/models/model-cards/gemini-robotics-on-device-2/
+具身：工厂长任务效率,>1 分钟长任务效率相对人工,2026,约 30,%,小米汽车工厂数据；<1 分钟短任务 70–80%,C,https://www.huxiu.com/article/4885268.html

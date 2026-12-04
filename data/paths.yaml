@@ -1,0 +1,70 @@
+# 职业路径模板：现在 → 1 年 → 2–3 年。工具按“现在”这一步的技能匹配度挑出最合适的 2–3 条。
+# 每一步写明要补的技能、对应岗位（jobs.csv 的 id）和依据（数据表里的节点/方向）。
+paths:
+  - id: semi_inspection
+    name: 半导体量检测算法
+    entry_job: semi_metrology_algo
+    steps:
+      - {when: 现在, role: "量检测设备厂 / 封测厂的视觉检测算法工程师", job: semi_metrology_algo, add_skills: []}
+      - {when: 1 年, role: "设备厂算法工程师，负责一类机台（明场/暗场/电子束）的缺陷检测与分类", job: semi_metrology_algo, add_skills: [optics_imaging, metrology]}
+      - {when: 2–3 年, role: "物理融合检测算法负责人，或转先进封装 / HBM 良率分析", job: adv_pkg_yield, add_skills: [semiconductor_process, statistics_spc]}
+    evidence_nodes: [cn_metrology, cn_adv_pkg, cn_hbm]
+    risks:
+      - "2027–2028 年超大厂资本开支若下调，封测、存储扩产会先推迟：盯 SEMI 设备出货同比转负、设备厂合同负债同比转负（data/industry_climate.csv、employer_financials.csv）"
+      - "雇主多为未稳定盈利的设备厂：入职前看 Z''、经营现金流和现金跑道"
+      - "基模“快”情景下常规缺陷分类会被通用视觉模型接管：要尽早往成像物理、亚像素量测靠，而不是只做分类网络"
+  - id: embodied_reliability
+    name: 具身系统可靠性 / 失败检测
+    entry_job: ai_eval_safety
+    steps:
+      - {when: 现在, role: "把异常检测、分布外检测用到模型/机器人运行监控（可从评测、可靠性岗切入）", job: ai_eval_safety, add_skills: [safety_reliability]}
+      - {when: 1 年, role: "具身公司的运行时监控、失败检测与安全闸门工程师", job: emb_deploy_reliability, add_skills: [robotics, field_deploy]}
+      - {when: 2–3 年, role: "具身系统可靠性负责人，或工厂场景的部署与验收负责人", job: emb_deploy_reliability, add_skills: [embedded, point_cloud_3d]}
+    evidence_nodes: [emb_deploy, emb_data]
+    risks:
+      - "具身资本高峰已在 2026H1 过去，按以往风口规律 2027 年可能出现缩招：优先选有真实订单和收入、融资间隔不超过 18 个月的雇主（data/employer_unlisted.csv）"
+      - "基模“慢”情景下具身落地更慢，岗位总量增长会低于预期；“快”情景下这类岗位反而更需要"
+  - id: metrology_to_embodied_qc
+    name: 精密质检（零部件 / 产线检测工位）
+    entry_job: emb_component_qc
+    steps:
+      - {when: 现在, role: "零部件厂或整机厂的视觉质检算法工程师", job: emb_component_qc, add_skills: []}
+      - {when: 1 年, role: "负责减速器、丝杠、灵巧手等零部件的量产检测方案", job: emb_component_qc, add_skills: [metrology, field_deploy]}
+      - {when: 2–3 年, role: "机器人“拿取 + 检测”一体化工位方案负责人", job: emb_deploy_reliability, add_skills: [robotics, point_cloud_3d]}
+    evidence_nodes: [emb_reducer, emb_hand, emb_deploy]
+    risks:
+      - "零部件 2027 年可能过剩、价格战：雇主利润被压缩，留意绿的谐波等上市公司毛利率和经营现金流"
+      - "基模“快”情景下常规外观质检自动化，需往量测和系统集成靠"
+  - id: infra
+    name: 训练 / 推理 infra 与国产芯片软件栈
+    entry_job: infra_inference
+    steps:
+      - {when: 现在, role: "推理部署 / 模型压缩工程师", job: infra_inference, add_skills: [inference_opt]}
+      - {when: 1 年, role: "CUDA / 国产芯片算子与推理框架工程师", job: cn_chip_software, add_skills: [cuda]}
+      - {when: 2–3 年, role: "AI 编译器或训练系统工程师", job: infra_inference, add_skills: [compilers, distributed_training]}
+    evidence_nodes: [cn_ai_compute, overseas_compute]
+    risks:
+      - "基模“快”情景下 AI 编程会接管大量算子和调优代码：要往系统设计、性能建模走"
+      - "国产芯片公司多数刚上市、部分未盈利：看现金跑道和合同负债"
+  - id: eval_safety
+    name: 模型评测与安全闸门
+    entry_job: ai_eval_safety
+    steps:
+      - {when: 现在, role: "评测 / 数据质量工程师", job: ai_eval_safety, add_skills: [evaluation]}
+      - {when: 1 年, role: "负责某一领域（工业、医疗、具身）模型上线前的评测与安全闸门", job: ai_eval_safety, add_skills: [safety_reliability]}
+      - {when: 2–3 年, role: "领域可靠性负责人（行业知识 + 评测方法）", job: ai_eval_safety, add_skills: [field_deploy]}
+    evidence_nodes: [emb_deploy, overseas_compute]
+    risks:
+      - "评测岗位总数目前不大，招聘数据质量低（C 级）"
+      - "这类岗位在基模越强时越需要；风险在于公司把评测外包或并入研发团队"
+  - id: multimodal_fm
+    name: 多模态基模
+    entry_job: mm_foundation
+    steps:
+      - {when: 现在, role: "大厂多模态算法工程师（后训练、数据、评测方向）", job: mm_foundation, add_skills: [foundation_models]}
+      - {when: 1 年, role: "多模态预训练 / 后训练核心团队成员", job: mm_foundation, add_skills: [pretraining, distributed_training]}
+      - {when: 2–3 年, role: "留在头部团队，或带着基模经验去产业端（制造、车企、具身）", job: emb_vla, add_skills: [robotics]}
+    evidence_nodes: [overseas_compute, cn_ai_compute]
+    risks:
+      - "基模已进入洗牌阶段，能稳定做预训练的约十来家：岗位集中在头部，中位数薪资并不高"
+      - "基模越强越集中，非核心岗位被收缩；最稳的退路是带着基模经验去产业端"

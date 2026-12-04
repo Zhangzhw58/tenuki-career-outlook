@@ -1,0 +1,11 @@
+direction,chain,stage,capital_peak,since,evidence,watch_next,grade,source_url
+AI 芯片 / 先进封装 / 量检测,compute,招聘高峰,未到（资本高峰附近）,2025,需求仍加速（英伟达 +103%）；芯片新发职位 +22.2%、年薪 +8.8%；尚未出现小公司停止花钱、头部收缩路线等信号,超大厂资本开支指引是否下调；封测/存储扩产是否推迟,B,https://www.yicai.com/news/103403665.html
+存储（DRAM/HBM）,compute,招聘高峰,2026（价格周期顶部）,2025,2027 产能售罄；但 TrendForce 预测 2027 下半年价格走平、2028 下跌,DRAM 合约价拐点；新厂投产节奏,B,https://trendforce.com/presscenter/news/20261127-13327.html
+训练 / 推理 infra,compute,招聘高峰,—,2024,基模缩招后仍扩张；高性能计算供需比 0.15,推理价格战是否压缩团队,B,https://www.tmtpost.com/7908225.html
+数据中心电力 / 液冷,compute,招聘高峰,未到,2025,变压器交期 2–3 年、约一半规划数据中心延期；电力是硬约束,超大厂资本开支指引；数据中心延期/取消比例,C,https://fortune.com/2026/09/03/ai-data-centers-demand-electric-grid/
+模型评测 / 安全闸门,compute,技术触发,未到,2025,以往风口退潮后评测、安全、行业落地岗位留下；目前岗位总量小、缺少招聘统计,大厂和行业公司是否设独立评测/安全团队,C,https://m.sohu.com/a/1083163990_237556
+大模型预训练（基模）,compute,洗牌,2024-02,2025,能稳定做预训练的约十来家；字节 Seed 一年近 70 人离职,头部团队是否继续收缩,B,https://tech.ifeng.com/c/8yMWqoeZu0t
+大模型应用 / Agent,compute,招聘高峰,2025-12（Manus 并购）,2026,Agent 岗位 2026H1 同比约 +300%；但 AI 领域供需比 1.02→1.23，求职者涌入，应届生拿不到面试,2027 年可能出现应用层缩招信号,C,https://m.sohu.com/a/1083163990_237556
+通用工业视觉（3C/锂电）,compute,缩招,—,2024,标准化调试被平台和零样本模型替代；工业视觉市场仍增长（+22%），但增量在高端检测,高端检测与 3D 视觉是否接住人才,C,https://paper.cnstock.com/html/2026-07/30/content_2250099.htm
+具身智能（整机 / VLA）,embodied,资本高峰,2026H1,2026,2026H1 融资 935 亿元，10 月月融资降约三分之一；中标 17 亿 vs 融资 935 亿；20 多家倒闭,按以往规律 2027 年出现缩招信号；先砍演示型和通用模型岗位,B,https://hao.cnyes.com/post/270240
+具身零部件,embodied,招聘高峰,2026,2025,扩产集中开工；谐波减速器 2027 年可能过剩,价格战与扩产推迟公告,C,https://finance.sina.com.cn/roll/2026-09-28/doc-initktny2898235.shtml

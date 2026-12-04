@@ -2,85 +2,50 @@
 
 [中文](README.md) | **English**
 
-> Where will the AI compute and embodied-AI supply chains be short over the next 2–3 years — **when, of what, of whom, and will foundation models eat those jobs?**
+> For **jobs, career development and industry outlook**: over the next 2–3 years, where in the AI compute and embodied-AI supply chains will **people be scarce, when, how stable are the employers, and will foundation models eat those jobs?**
 
 [![Weekly update](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml/badge.svg)](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml)
 Code MIT · Data CC BY 4.0 · [Dashboard](https://zhangzhw58.github.io/ai-gap-radar/) · [Latest report (Chinese)](reports/2026-12.md)
 
-Most "AI chip supply/demand" trackers are built for stock picking: hand-entered data, no timeline, and nothing about people. This project takes the angle of **an individual choosing a career** and links three things:
+> ⚠️ **Not investment advice.** This project helps people choose a direction and an employer. It does not assess share prices or recommend buying or selling anything.
 
-1. **Capacity timelines** — for each supply-chain node, when capacity is announced, broken ground, ramped and released, by quarter;
-2. **Gaps → jobs** — which node is short in which window, and which roles and skills that implies;
-3. **Foundation-model risk** — how much of each role can be done by a general model plus a little data.
+## What it tracks
 
-It is **China-first**: Huawei Ascend, Cambricon, Hygon, Moore Threads, MetaX, SMIC, CXMT, JCET, TFME and SJSemi are tracked separately.
+1. **Gap timeline** — which supply-chain node is short or oversupplied in which half-year (capacity, expansion, ramp, release);
+2. **Gaps → jobs** — which roles and skills each gap implies, with salary ranges;
+3. **Hype-cycle stage** — trigger, capital peak, hiring peak, hiring contraction or shake-out, compared with past waves (CV, L4 autonomy, foundation models, blockchain, O2O, agents);
+4. **Stronger foundation models** — replacement risk per role over time under slow / medium / fast capability scenarios, tracked against milestones (METR time horizons, SWE-bench, OSWorld, robotics benchmarks); which roles get replaced and which become *more* needed (reliability, safety gating, data, domain process);
+5. **Employer risk** — for listed employers, Altman Z'' (book-value version, price-independent), cash runway, operating-cash-flow margin and contract liabilities from quarterly filings via AKShare; for private firms, funding gaps, unpaid wages, social-insurance and bankruptcy records.
 
-## Current view (December 2026)
+China-first throughout. Charts, reports and most notes are in Chinese; data columns include English names.
 
-![Gap timeline](docs/charts/gap_timeline.png)
+![Job scorecard](docs/charts/jobs_scorecard.png)
 
-- **The bottleneck is moving later.** TSMC's CoWoS gap narrows to ~10% by end-2026 and eases in 2027; memory is the tightest link in 2027 but also turns first (NAND prices fall from 2027Q1, DRAM flattens in 2H27); power is the hardest constraint in the US.
-- **China's gap lasts longer.** Policy locks demand onto domestic chips while supply is limited by leading-edge logic, HBM yield and advanced packaging. 2027–28 is China's ramp window, where **yield and metrology/inspection** matter most.
-- **Embodied-AI hardware may be oversupplied from 2027; what's scarce is real-robot data and field deployment.**
-- **Overcapacity risk is mostly after 2028.** Today's warning signs are financial (hyperscaler cash flow, depreciation), not prices (GPU rental prices are still rising).
-
-![Jobs matrix](docs/charts/jobs_matrix.png)
-
-Charts and the monthly report are in Chinese; data columns include English names (`name_en`, `statement_en`).
-
-## Layout
-
-```
-data/
-  nodes.yaml               supply-chain nodes (compute / embodied; China listed separately)
-  gap_timeline.csv         gap level per node, 2025H2–2028H2 (-2 surplus … +2 shortage), with rationale
-  capacity_events.csv      capacity / expansion / ramp events (confirmed / reported / forecast / unverified)
-  jobs.csv                 role families: gap score, FM-replacement risk, salary range, evidence grade
-  policy_events.csv        US–China policy timeline
-  market_events.csv        funding, IPOs, earnings, governance events
-  price_signals.csv        price signals (GPU rental, memory contract prices, component prices)
-  practitioner_notes.csv   practitioner voices (anecdote / listing / report / commentary)
-  predictions.csv          falsifiable forecasts, scored when due
-  external/                auto-fetched data (Epoch AI, GPU rental index)
-research/                  source notes (every item dated and linked)
-reports/                   monthly reports
-scripts/                   validation, fetching, charts, dashboard
-docs/                      GitHub Pages dashboard
-```
-
-Every row carries a source URL, a date and a source type (official / media / broker-analyst). Gap levels and job scores are **judgements** with their rationale on the same row — PRs welcome.
-
-## Run locally
+## Résumé → career paths (local only)
 
 ```bash
 pip install -r requirements.txt
+python tools/career_path.py resumes/my_cv.pdf --out out/report.md [--scenario slow|mid|fast]
+```
+
+Outputs detected skills, skill distance to each role family, 2–3 paths (now → 1 year → 2–3 years) with the data behind them and the conditions under which each path breaks (including the foundation-model scenarios). No total score. **Runs offline; nothing is uploaded**; `resumes/` and `out/` are git-ignored. A Claude Code Skill (`.claude/skills/career-path`) wraps the same tool. Demo: [fictional résumé](examples/resume_example.md) → [report](examples/resume_example_report.md).
+
+## Layout & running
+
+See the Chinese README for the full file list. Every row has a source URL, a date and a data-quality grade (A structured/official, B fixed web page or PDF, C manual or inferred). Hiring-platform metrics are labelled by platform definition and never mixed (Liepin's tightness index: higher = scarcer; Maimai's supply/demand ratio: lower = scarcer).
+
+```bash
 python scripts/validate.py
-python scripts/fetch_epoch.py
-python scripts/fetch_gpu_index.py
-python scripts/build_charts.py
-python scripts/build_site.py
+python scripts/fetch_epoch.py && python scripts/fetch_gpu_index.py
+pip install akshare && python scripts/fetch_employer_financials.py
+python scripts/build_charts.py && python scripts/build_site.py
 ```
 
 A GitHub Actions workflow refreshes external data, charts and the dashboard every Monday.
 
-## Forecast ledger
-
-Each judgement is written as "by date X, metric Y will be in range Z" with a subjective probability, and marked `hit` / `miss` when due. See [data/predictions.csv](data/predictions.csv).
-
-## Contributing
-
-Add a row to the relevant CSV (source URL and date required), run `python scripts/validate.py`, and open a PR. When changing a score, explain why in `basis` / `rationale`.
-
-## Related work & sources
-
-- [Epoch AI data](https://epoch.ai/data) — AI chip sales, CoWoS/HBM consumption, frontier data centers (CC BY 4.0; used directly).
-- [Computable GPU Index](https://github.com/getcomputable/gpu-index) — open GPU rental price index (data CC BY-NC 4.0).
-- "Chokepoint" Claude Skills (Serenity series, Perilla Leaf) — stock-picking methodology.
-- Indeed Hiring Lab [ai-tracker](https://github.com/hiring-lab/ai-tracker) — AI share of job postings.
-
 ## Disclaimer
 
-Most figures come from public reports and secondary sources with inconsistent definitions; check the original source before citing. Not investment or career advice.
+Not investment or career advice. Figures come from public reports and platform statistics with inconsistent definitions; check the original sources. Scores are judgements — issues and PRs welcome.
 
 ## License
 

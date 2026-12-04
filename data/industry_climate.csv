@@ -1,0 +1,14 @@
+indicator,scope,period,value,unit,change,grade,source_type,as_of,source_url
+SEMI 全球半导体设备出货,全球,2026Q2,405.3,亿美元,同比 +23%，环比 +11%,B,券商/机构,2026-09-03,https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-23-percent-year-over-year-in-q2-2026-semi-reports
+SEMI 半导体设备出货（中国大陆）,中国,2026Q2,119.1,亿美元,同比 +5%,B,券商/机构,2026-09-03,https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-23-percent-year-over-year-in-q2-2026-semi-reports
+SEMI 半导体设备出货（韩国）,韩国,2026Q2,90.8,亿美元,同比 +54%（HBM 扩产）,B,券商/机构,2026-09-03,https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-23-percent-year-over-year-in-q2-2026-semi-reports
+SEMI 全年设备销售预测,全球,2026,1659,亿美元,+23.2%,B,券商/机构,2026,https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports
+SEMI 全年设备销售预测,全球,2028,2290,亿美元,—,B,券商/机构,2026,https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports
+中芯国际产能利用率,中国,2026Q2,93.7,%,—,A,官方,2026-08,https://stock.10jqka.com.cn/20261113/c681813350.shtml
+中芯国际产能利用率,中国,2026Q3,97.3,%,环比 +3.6pp,A,官方,2026-11-12,https://stock.10jqka.com.cn/20261113/c681813350.shtml
+中科飞测合同负债（在手订单代理）,中国,2026Q3,14.30,亿元,同比 +151.7%,A,官方,2026-11,https://data.eastmoney.com/report/info/AP202611031831355756.html
+精测电子在手订单,中国,2026Q3,54.50,亿元,其中半导体 36.57 亿（+105%）,C,券商/机构,2026-10-29,https://news.10jqka.com.cn/20261029/c681224358.shtml
+国内封测扩产投资,中国,2026H1,近 400,亿元,—,C,媒体,2026-07-13,https://finance.eastmoney.com/a/202607133803982388.html
+具身智能融资额（月）,中国,2026-10,约 100,亿元,较上半年月均 150 多亿下降约三分之一,C,媒体,2026-11-16,https://m.chinaventure.com.cn/news/114-20261116-394056.html
+具身智能中标金额 vs 融资额,中国,2026H1,17.23 vs 935,亿元,中标中教育科研采购占 55.5%,C,媒体,2026,https://hao.cnyes.com/post/270240
+城镇调查失业率,中国,2026 前三季度均值,5.2,%,30–59 岁 4.1%,A,官方,2026-10-19,https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261019_1965632.html

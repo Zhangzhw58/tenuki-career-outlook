@@ -11,3 +11,6 @@ P009,2026-12-04,2028-03-31,猎聘等口径 2027 年芯片行业平均招聘年�
 P010,2026-12-04,2028-01-31,特斯拉 Optimus 在 2027 年内开始对外部客户交付,Tesla Optimus begins external deliveries in 2027,公司公告,0.35,open,,,V3 多次推迟；公司称 2027 年底对外交付
 P011,2026-12-04,2028-03-31,国内谐波减速器主流价格 2027 年同比下降 15% 以上,Domestic harmonic reducer prices fall ≥15% YoY in 2027,行业报道,0.6,open,,,潜在产能 150–200 万台/年 vs 需求百万台出头
 P012,2026-12-04,2027-12-31,2027 年出现人形机器人整机企业被并购、停业或撤回 IPO 的公开报道不少于 5 起,≥5 humanoid makers merged/closed/IPO withdrawn in 2027,公开报道计数,0.6,open,,,发改委准入退出机制；150+ 家整机企业
+P013,2026-12-04,2027-12-31,2027 年内国内具身智能月融资额至少连续两个季度低于 2026H1 月均的一半,China embodied-AI monthly funding below half the 1H26 average for two consecutive quarters in 2027,IT桔子/媒体统计,0.5,open,,,2026-10 月融资已较上半年月均下降约三分之一
+P014,2026-12-04,2027-12-31,2027 年内至少两家头部具身公司公开缩减算法团队或收缩产品线,At least two leading embodied-AI firms publicly cut algorithm teams or product lines in 2027,公开报道,0.55,open,,,以往风口资本高峰→缩招 6–12 个月；具身资本高峰 2026H1
+P015,2026-12-04,2027-07-31,METR 新口径前沿模型 50% 任务时长在 2027 年中超过 54 小时,METR frontier 50% time horizon exceeds 54 hours by mid-2027,METR 官方发布,0.55,open,,,2026-11 约 27 小时，翻倍时间约 3.6 个月；用于区分慢/中/快情景
