@@ -9,7 +9,7 @@ import markdown
 from common import ROOT, read_csv
 
 DOCS = ROOT / "docs"
-REPO = "https://github.com/Zhangzhw58/ai-gap-radar"
+REPO = "https://github.com/Zhangzhw58/tenuki-career-outlook"
 e = html.escape
 
 
@@ -127,7 +127,7 @@ def main():
     page = f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>缺口雷达 AI Gap Radar · 就业与职业发展</title>
+<title>脱先 · 就业与职业发展</title>
 <style>
 :root{{--bg:#faf9f9;--card:#fff;--ink:#1f2328;--ink2:#6b7280;--line:#e3e5e8;--accent:#3b915d}}
 *{{box-sizing:border-box}}
@@ -144,9 +144,10 @@ img{{max-width:100%;height:auto;display:block;margin:auto}}
 th,td{{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}}
 th{{color:var(--ink2);font-weight:600;white-space:nowrap}}
 .report h1{{font-size:20px}} .report h2{{font-size:17px;border:0;margin-top:22px}}
-.note{{font-size:13px;color:var(--ink2)}} .warn{{background:#fff8e6;border:1px solid #f3dfa6;border-radius:8px;padding:8px 12px;font-size:13.5px}}
+.motto{{font-size:13px;color:var(--ink2);font-style:italic;margin:-2px 0 6px}} .note{{font-size:13px;color:var(--ink2)}} .warn{{background:#fff8e6;border:1px solid #f3dfa6;border-radius:8px;padding:8px 12px;font-size:13.5px}}
 </style></head><body><main>
-<h1>缺口雷达 · AI Gap Radar</h1>
+<h1>脱先</h1>
+<div class="motto">Leave the local fight. Take the bigger point.</div>
 <div class="sub">面向就业、职业发展和行业前景：未来 2–3 年 AI 算力链和具身智能链上哪里缺人、什么时候缺、雇主稳不稳、会不会被基础模型吃掉。构建于 {date.today():%Y-%m-%d} · <a href="{REPO}">GitHub</a> · <a href="{REPO}/blob/main/README_EN.md">English</a></div>
 <p class="warn">本项目用于就业和职业决策参考，<b>不构成投资建议</b>，不评价任何公司的股价。数据多来自公开报道和平台统计，口径不一，请以原始来源为准。</p>
 <nav>{nav}</nav>

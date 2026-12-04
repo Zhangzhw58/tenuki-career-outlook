@@ -15,7 +15,7 @@ OUT = DATA / "external" / "gpu_index.csv"
 FIELDS = ["observed_at", "sku", "value_usd_gpu_hr", "stability_band_usd_gpu_hr", "methodology_id"]
 
 try:
-    req = urllib.request.Request(URL, headers={"User-Agent": "ai-gap-radar/0.1"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "tenuki-career-outlook/0.1"})
     with urllib.request.urlopen(req, timeout=60) as r:
         d = json.load(r)
 except Exception as e:

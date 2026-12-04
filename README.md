@@ -1,11 +1,15 @@
-# 缺口雷达 · AI Gap Radar
+# 脱先
+
+<sub>Leave the local fight. Take the bigger point.</sub>
 
 **中文** | [English](README_EN.md)
 
 > 面向**就业、职业发展和行业前景**：未来 2–3 年，AI 算力链和具身智能链上**哪里缺人、什么时候缺、雇主稳不稳、会不会被基础模型吃掉**。
 
-[![每周更新](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml/badge.svg)](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml)
-代码 MIT · 数据 CC BY 4.0 · [在线看板](https://zhangzhw58.github.io/ai-gap-radar/) · [最新月报](reports/2026-12.md) · [用自己的简历算路径](#用自己的简历算路径)
+[![每周更新](https://github.com/Zhangzhw58/tenuki-career-outlook/actions/workflows/weekly-update.yml/badge.svg)](https://github.com/Zhangzhw58/tenuki-career-outlook/actions/workflows/weekly-update.yml)
+代码 MIT · 数据 CC BY 4.0 · [在线看板](https://zhangzhw58.github.io/tenuki-career-outlook/) · [最新月报](reports/2026-12.md) · [用自己的简历算路径](#用自己的简历算路径)
+
+> **为什么叫“脱先”**：围棋里，“脱先”是对手在局部落子后暂且不应，抢先落到别处更大的地方。前提是看清全局，判断局部可以先放一放。选方向也一样：不必在眼前一个岗位、一个热词上纠缠，先看清整条产业链哪里更大、哪里会缺人。
 
 > ⚠️ **本项目不构成投资建议。** 它回答的是“去哪个方向、哪家雇主工作更稳”，不评价任何公司的股价，也不提供买卖建议。
 
@@ -32,7 +36,7 @@
 
 ![风口周期对照](docs/charts/hype_timeline.png)
 
-详见 [2026 年 12 月月报](reports/2026-12.md) 和 [在线看板](https://zhangzhw58.github.io/ai-gap-radar/)。
+详见 [2026 年 12 月月报](reports/2026-12.md) 和 [在线看板](https://zhangzhw58.github.io/tenuki-career-outlook/)。
 
 ## 用自己的简历算路径
 

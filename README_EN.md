@@ -1,11 +1,15 @@
-# AI Gap Radar · 缺口雷达
+# Tenuki
+
+<sub>Leave the local fight. Take the bigger point.</sub>
 
 [中文](README.md) | **English**
 
 > For **jobs, career development and industry outlook**: over the next 2–3 years, where in the AI compute and embodied-AI supply chains will **people be scarce, when, how stable are the employers, and will foundation models eat those jobs?**
 
-[![Weekly update](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml/badge.svg)](https://github.com/Zhangzhw58/ai-gap-radar/actions/workflows/weekly-update.yml)
-Code MIT · Data CC BY 4.0 · [Dashboard](https://zhangzhw58.github.io/ai-gap-radar/) · [Latest report (Chinese)](reports/2026-12.md)
+[![Weekly update](https://github.com/Zhangzhw58/tenuki-career-outlook/actions/workflows/weekly-update.yml/badge.svg)](https://github.com/Zhangzhw58/tenuki-career-outlook/actions/workflows/weekly-update.yml)
+Code MIT · Data CC BY 4.0 · [Dashboard](https://zhangzhw58.github.io/tenuki-career-outlook/) · [Latest report (Chinese)](reports/2026-12.md)
+
+> **Why “Tenuki”**: in Go, *tenuki* (脱先) means leaving a local exchange unanswered to play first at a bigger point elsewhere — which only works if you read the whole board. Choosing a career is similar: step back from one job title or one buzzword and look at where the whole supply chain will be short of people.
 
 > ⚠️ **Not investment advice.** This project helps people choose a direction and an employer. It does not assess share prices or recommend buying or selling anything.
 
